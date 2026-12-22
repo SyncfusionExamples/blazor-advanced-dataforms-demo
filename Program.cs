@@ -1,4 +1,4 @@
-using BlazorApp_net8.Components;
+using BlazorApp.Components;
 using Syncfusion.Blazor;
 
 var builder = WebApplication.CreateBuilder(args);

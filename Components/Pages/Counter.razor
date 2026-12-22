@@ -1,13 +1,19 @@
 ﻿@page "/counter"
 @rendermode InteractiveServer
 
-@* @using Syncfusion.Blazor.Inputs
-@using Syncfusion.Blazor.Calendars
+<PageTitle>Counter</PageTitle>
 
-<h3>InputActionConfirmPopup</h3>
+<h1>Counter</h1>
 
-<br/>
+<p role="status">Current count: @currentCount</p>
 
-<SfTextBox/>
-<SfNumericTextBox TValue="int"/>
-<SfDateTimePicker TValue="DateTime"/> *@
+<button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+
+@code {
+    private int currentCount = 0;
+
+    private void IncrementCount()
+    {
+        currentCount++;
+    }
+}
