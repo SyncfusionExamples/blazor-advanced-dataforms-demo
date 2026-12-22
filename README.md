@@ -31,12 +31,12 @@ git clone https://github.com/SyncfusionExamples/blazor-advanced-dataforms-demo.g
 1. Open the cloned repository folder.
 2. Open the project file:
 
-   `BlazorApp-net8.csproj`
+   `BlazorApp.csproj`
 
 3. Restore the NuGet packages by rebuilding the project.
 4. Set the startup project to:
 
-   `BlazorApp-net8`
+   `BlazorApp`
 
 5. Build the project.
 6. Run the application using `Ctrl+F5`.
